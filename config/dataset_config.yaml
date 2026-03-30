@@ -1,0 +1,45 @@
+# Dataset generation configuration
+
+render:
+  resolution_x: 1024
+  resolution_y: 1024
+  samples: 128          # cycles samples per image
+  engine: CYCLES        # CYCLES or BLENDER_EEVEE
+
+dataset:
+  num_images: 500
+  output_dir: ../dataset
+  seed: 42
+
+camera:
+  height_min: 0.5       # meters above froth surface
+  height_max: 2.0
+  angle_min: 60         # degrees from horizontal (60=looking down)
+  angle_max: 90         # 90=straight down
+  fov_min: 40           # degrees
+  fov_max: 80
+
+bubbles:
+  count_min: 50
+  count_max: 300
+  radius_min: 0.005     # meters
+  radius_max: 0.04
+  layer_depth: 0.02     # thickness of froth layer
+
+cell:
+  width: 1.0            # tank width in meters
+  length: 1.0
+  depth: 0.5
+
+lighting:
+  hdri_strength_min: 0.5
+  hdri_strength_max: 2.0
+  sun_energy_min: 1.0
+  sun_energy_max: 5.0
+
+# Segmentation classes
+classes:
+  0: background
+  1: froth_surface      # liquid/froth interface
+  2: bubble             # individual bubbles
+  3: cell_wall          # tank walls visible

@@ -1,0 +1,8 @@
+# Post-processing and verification tools (NOT needed inside Blender)
+numpy
+opencv-python
+matplotlib
+pyyaml
+
+# Optional: for COCO annotation export
+# pycocotools

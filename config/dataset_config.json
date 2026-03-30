@@ -1,0 +1,72 @@
+{
+  "render": {
+    "resolution_x": 1024,
+    "resolution_y": 1024,
+    "samples": 48,
+    "engine": "CYCLES"
+  },
+  "dataset": {
+    "num_images": 50,
+    "output_dir": "dataset",
+    "seed": 42
+  },
+  "camera": {
+    "height": 0.75,
+    "angle": 5,
+    "fov": 60,
+    "static": true
+  },
+  "bubbles": {
+    "count": 2000,
+    "radius_small_min": 0.0005,
+    "radius_small_max": 0.012,
+    "radius_large_min": 0.012,
+    "radius_large_max": 0.065,
+    "overlap_factor": 0.78,
+    "max_attempts": 150,
+    "gap_filler_count": 7000,
+    "gap_filler_overlap": 0.50,
+    "xy_stretch": 0.35,
+    "deferred_retry": false,
+    "deform_bubbles": true,
+    "deform_strength": 0.25,
+    "deform_neighbor_scale": 0.78
+  },
+  "animation": {
+    "flow_x": 0.003,
+    "flow_y": 0.001,
+    "turbulence": 0.002
+  },
+  "weir": {
+    "enabled": true,
+    "x_position": -0.15,
+    "angle_deg": 5,
+    "height": 0.06,
+    "bar_width": 0.015,
+    "trough_z_offset": -0.06,
+    "cascade_width": 0.08,
+    "dome_height": 0.020,
+    "dome_width": 0.18
+  },
+  "cell": {
+    "width": 1.0,
+    "length": 1.0,
+    "depth": 0.5
+  },
+  "lighting": {
+    "sun_energy_min": 8.0,
+    "sun_energy_max": 8.0,
+    "fixed": true
+  },
+  "hdri": {
+    "path": "config/hdri/industrial_workshop_foundry_1k.exr",
+    "strength": 0.12,
+    "rotation": 0
+  },
+  "classes": {
+    "0": "background",
+    "1": "froth_surface",
+    "2": "bubble",
+    "3": "cell_wall"
+  }
+}

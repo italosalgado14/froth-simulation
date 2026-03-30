@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(blender *)",
+      "Bash(uv run *)",
+      "Bash(uv pip *)",
+      "Bash(ls *)",
+      "Bash(mkdir *)",
+      "Read",
+      "Edit",
+      "Write"
+    ]
+  }
+}
